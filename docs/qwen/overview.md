@@ -500,7 +500,7 @@ In-depth threads grouping related references by lineage. Each thread doc has an 
 [DoRA]: ../papers/peft_2024_dora.md "Liu et al., DoRA: Weight-Decomposed LoRA (2024)"
 [LoRAplus]: ../papers/peft_2024_lora-plus.md "Hayou et al., LoRA+ (2024)"
 [GaLore]: ../papers/peft_2024_galore.md "Zhao et al., GaLore (2024)"
-[IA3]: https://arxiv.org/abs/2205.05638 "Liu et al., Few-Shot PEFT is Better and Cheaper than ICL (IA³, 2022)"
+[IA3]: ../papers/peft_2022_ia3-t-few.md "Liu et al., Few-Shot PEFT is Better and Cheaper than ICL (IA³, 2022)"
 [GPTQ]: https://arxiv.org/abs/2210.17323 "Frantar et al., GPTQ (2022)"
 [AWQ]: https://arxiv.org/abs/2306.00978 "Lin et al., AWQ (2023)"
 [SmoothQuant]: https://arxiv.org/abs/2211.10438 "Xiao et al., SmoothQuant (2022)"
