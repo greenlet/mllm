@@ -502,7 +502,7 @@ In-depth threads grouping related references by lineage. Each thread doc has an 
 [GaLore]: ../papers/peft_2024_galore.md "Zhao et al., GaLore (2024)"
 [IA3]: ../papers/peft_2022_ia3-t-few.md "Liu et al., Few-Shot PEFT is Better and Cheaper than ICL (IA³, 2022)"
 [GPTQ]: ../papers/quantization_2022_gptq.md "Frantar et al., GPTQ (2022)"
-[AWQ]: https://arxiv.org/abs/2306.00978 "Lin et al., AWQ (2023)"
+[AWQ]: ../papers/quantization_2023_awq.md "Lin et al., AWQ (2023)"
 [SmoothQuant]: https://arxiv.org/abs/2211.10438 "Xiao et al., SmoothQuant (2022)"
 [KD]: ../papers/distill_2015_hinton-kd.md "Hinton et al., Distilling the Knowledge in a Neural Network (2015)"
 [ModelSoups]: https://arxiv.org/abs/2203.05482 "Wortsman et al., Model Soups (2022)"

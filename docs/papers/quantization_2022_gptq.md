@@ -729,7 +729,7 @@ The baselines printed in that table are **88.53 F1** and **27.66 PPL**. Table 3 
 
 [Optimal Brain Compression, which supplies the OBQ foundation](https://arxiv.org/abs/2208.11580), explains the older row-specific second-order approach that GPTQ makes scalable. The official repository's activation-order, within-block sequential, and static-group extensions address limitations of the baseline procedure and its deployment layout.
 
-[AWQ: Activation-aware Weight Quantization](https://arxiv.org/abs/2306.00978) later explores activation-informed weight scaling and low-bit deployment through a different calibration strategy. [SmoothQuant](https://arxiv.org/abs/2211.10438) addresses activation outliers by migrating quantization difficulty between weights and activations; its weight-and-activation emphasis is distinct from GPTQ's weight-only reconstruction.
+[AWQ: Activation-aware Weight Quantization](quantization_2023_awq.md) later explores activation-informed weight scaling and low-bit deployment through a different calibration strategy. [SmoothQuant](https://arxiv.org/abs/2211.10438) addresses activation outliers by migrating quantization difficulty between weights and activations; its weight-and-activation emphasis is distinct from GPTQ's weight-only reconstruction.
 
 [QLoRA](peft_2023_qlora.md) combines a frozen quantized base with trainable low-rank adapters, but its NF4/double-quantization choices are not GPTQ's second-order solver or the same storage grid. [LoRA](peft_2021_lora.md) and [IA3/T-Few](peft_2022_ia3-t-few.md) address task adaptation by training small added state; GPTQ addresses inference compression without task-adapter training.
 
@@ -745,7 +745,7 @@ The central lasting idea is to treat quantization as **data-aware reconstruction
 - **Blog posts / talks / videos:** no separate source used for this recap.
 - **OpenReview / venue page:** [ICLR 2023 forum](https://openreview.net/forum?id=tcbBPnfwxS); article content for this recap was verified from the pinned arXiv version, as OpenReview retrieval required interactive verification.
 - **Papers-with-Code:** not used as an evidence source.
-- **Related / successor papers:** [Optimal Brain Compression](https://arxiv.org/abs/2208.11580) | [AWQ](https://arxiv.org/abs/2306.00978) | [SmoothQuant](https://arxiv.org/abs/2211.10438) | [QLoRA recap](peft_2023_qlora.md) | [LoRA recap](peft_2021_lora.md) | [IA3/T-Few recap](peft_2022_ia3-t-few.md).
+- **Related / successor papers:** [Optimal Brain Compression](https://arxiv.org/abs/2208.11580) | [AWQ](quantization_2023_awq.md) | [SmoothQuant](https://arxiv.org/abs/2211.10438) | [QLoRA recap](peft_2023_qlora.md) | [LoRA recap](peft_2021_lora.md) | [IA3/T-Few recap](peft_2022_ia3-t-few.md).
 - **Figure provenance:** all four SVGs are original assets from arXiv v2: Figure 2, both Figure 1 panels, and Figure 4. The implementation/data-flow diagram is authored for this recap.
 
 ```bibtex
