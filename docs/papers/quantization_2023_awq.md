@@ -44,7 +44,7 @@ That experiment diagnoses the problem, but mixed-precision exceptions complicate
 
 [GPTQ](quantization_2022_gptq.md) minimizes an activation-weighted reconstruction error using approximate second-order information and compensating updates to remaining weights. AWQ instead constrains its choices to channel rescaling and clipping, followed by ordinary grouped quantization. It does not train new free weight values with gradient descent, and it does not perform GPTQ's sequential error-compensation updates.
 
-[SmoothQuant](https://arxiv.org/abs/2211.10438) also uses an exact weight/activation rescaling, but primarily addresses difficult **activation quantization** in a W8A8 setting. AWQ deliberately keeps activations floating-point and uses the reparameterization to improve low-bit **weight** quantization. The mathematical similarity does not make the quantization target, scaling objective, or inference kernel interchangeable.
+[SmoothQuant](quantization_2022_smoothquant.md) also uses an exact weight/activation rescaling, but primarily addresses difficult **activation quantization** in a W8A8 setting. AWQ deliberately keeps activations floating-point and uses the reparameterization to improve low-bit **weight** quantization. The mathematical similarity does not make the quantization target, scaling objective, or inference kernel interchangeable.
 
 ## Key idea
 
@@ -774,7 +774,7 @@ The short-prompt batch-one speed protocol favors memory-bound decoding. Large ba
 
 ### Related methods and what to study next
 
-[GPTQ](quantization_2022_gptq.md) is the natural comparison for second-order/error-compensating weight quantization and the demonstrated low-bit composition. [SmoothQuant](https://arxiv.org/abs/2211.10438) is the complementary study of equivalent rescaling for weight-and-activation quantization. [QLoRA](peft_2023_qlora.md) concerns finetuning a quantized base with trainable low-rank adapters, rather than AWQ's post-training deployment search; combining quantized storage and adapters introduces separate training and inference considerations.
+[GPTQ](quantization_2022_gptq.md) is the natural comparison for second-order/error-compensating weight quantization and the demonstrated low-bit composition. [SmoothQuant](quantization_2022_smoothquant.md) is the complementary study of equivalent rescaling for weight-and-activation quantization. [QLoRA](peft_2023_qlora.md) concerns finetuning a quantized base with trainable low-rank adapters, rather than AWQ's post-training deployment search; combining quantized storage and adapters introduces separate training and inference considerations.
 
 Later systems should be compared at matched bit widths, group/zero-point formats, model and tokenizer versions, prompt and output lengths, cache behavior, and software baselines. A useful successor needs to improve one or more of numerical accuracy, calibration cost, graph coverage, packed-kernel efficiency, or complete serving behavior; those are distinct axes.
 
@@ -806,7 +806,7 @@ Later systems should be compared at matched bit widths, group/zero-point formats
 ```
 
 - **Related local recaps:** [GPTQ](quantization_2022_gptq.md), [QLoRA](peft_2023_qlora.md), [LoRA](peft_2021_lora.md), and [IA3 / T-Few](peft_2022_ia3-t-few.md).
-- **Related primary paper:** [SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models](https://arxiv.org/abs/2211.10438).
+- **Related primary paper:** [SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models](quantization_2022_smoothquant.md).
 
 [scale-code]: https://github.com/mit-han-lab/llm-awq/blob/d6e797a42b9ef7778de8ee2352116e0f48a78d61/awq/quantize/auto_scale.py
 [clip-code]: https://github.com/mit-han-lab/llm-awq/blob/d6e797a42b9ef7778de8ee2352116e0f48a78d61/awq/quantize/auto_clip.py
