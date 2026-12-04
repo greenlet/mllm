@@ -701,7 +701,7 @@ Figures L.1-L.2 show additional gains on top of within-trajectory EMA/SWA. This 
 
 **Task arithmetic** ([Ilharco et al., 2022](https://arxiv.org/abs/2212.04089)) makes fine-tuning deltas explicit and studies adding/subtracting task vectors. The shared-base identity above helps relate it to soups, while task composition and the same-task validation recipe are distinct objectives.
 
-**TIES-Merging** ([Yadav et al., 2023](https://arxiv.org/abs/2306.01708)) targets interference among task updates through trimming, sign election, and sign-consistent merging. It is a follow-up to the broader weight-merging problem, not an ingredient-selection rule already present in Model Soups.
+**TIES-Merging** ([Yadav et al., 2023](merging_2023_ties-merging.md)) targets interference among task updates through trimming, sign election, and sign-consistent merging. It is a follow-up to the broader weight-merging problem, not an ingredient-selection rule already present in Model Soups.
 
 **DARE** ([Yu et al., 2023](https://arxiv.org/abs/2311.03099)) sparsifies and rescales fine-tuning deltas before composition. Its premise and trade-offs concern task-update redundancy, whereas the central soup operation is dense averaging of selected compatible checkpoints.
 
@@ -722,7 +722,7 @@ Finally, [knowledge distillation](distill_2015_hinton-kd.md) remains useful when
 - **Papers-with-Code:** not used as a primary source.
 - **Original figure sources:** [Figure 1](https://arxiv.org/html/2203.05482v3/teaser_small.svg), [Figure 2](https://arxiv.org/html/2203.05482v3/avg_fig_small.svg), [Figure B.2](https://arxiv.org/html/2203.05482v3/varied_seed.svg), [Figure K.1, calibrated row](https://arxiv.org/html/2203.05482v3/beta_source_wse_approx1.svg).
 - **Related local recaps:** [knowledge distillation](distill_2015_hinton-kd.md), [BERT](bert-encoder_2018_bert-pretraining.md), [T5](backbone_2019_t5-prefix-lm.md).
-- **Related / successor papers:** [SWA](https://arxiv.org/abs/1803.05407), [WiSE-FT](https://arxiv.org/abs/2109.01903), [task arithmetic](https://arxiv.org/abs/2212.04089), [TIES-Merging](https://arxiv.org/abs/2306.01708), [DARE](https://arxiv.org/abs/2311.03099).
+- **Related / successor papers:** [SWA](https://arxiv.org/abs/1803.05407), [WiSE-FT](https://arxiv.org/abs/2109.01903), [task arithmetic](https://arxiv.org/abs/2212.04089), [TIES-Merging](merging_2023_ties-merging.md), [DARE](https://arxiv.org/abs/2311.03099).
 
 **BibTeX:**
 

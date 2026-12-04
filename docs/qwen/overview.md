@@ -506,7 +506,7 @@ In-depth threads grouping related references by lineage. Each thread doc has an 
 [SmoothQuant]: ../papers/quantization_2022_smoothquant.md "Xiao et al., SmoothQuant (2022)"
 [KD]: ../papers/distill_2015_hinton-kd.md "Hinton et al., Distilling the Knowledge in a Neural Network (2015)"
 [ModelSoups]: ../papers/merging_2022_model-soups.md "Wortsman et al., Model Soups (2022)"
-[TIES]: https://arxiv.org/abs/2306.01708 "Yadav et al., TIES-Merging (2023)"
+[TIES]: ../papers/merging_2023_ties-merging.md "Yadav et al., TIES-Merging (2023)"
 [DARE]: https://arxiv.org/abs/2311.03099 "Yu et al., DARE (2023)"
 [CatForget]: https://arxiv.org/abs/1612.00796 "Kirkpatrick et al., Overcoming Catastrophic Forgetting (EWC, 2016)"
 [MRL]: https://arxiv.org/abs/2205.13147 "Kusupati et al., Matryoshka Representation Learning (2022)"
