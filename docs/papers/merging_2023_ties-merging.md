@@ -611,7 +611,7 @@ The few-shot mean-initialized result **67.7 minus 66.4 equals 1.3 points**. Appe
 
 **Fisher merging** ([Matena and Raffel](https://arxiv.org/abs/2111.09832)) uses a local importance approximation based on Fisher information. **RegMean** ([Jin et al.](https://arxiv.org/abs/2212.09849)) fits layerwise merged transformations using activation statistics. TIES is attractive when only compatible checkpoint weights and a reusable recipe are available; the information requirements differ.
 
-**DARE** ([Yu et al.](https://arxiv.org/abs/2311.03099)), a subsequent update-sparsification method, randomly drops and rescales task-vector entries before composition. This differs from magnitude trimming and can be used in a broader merging pipeline; it is not part of the original TIES algorithm.
+**DARE** ([Yu et al.](merging_2023_dare-super-mario.md)), a subsequent update-sparsification method, randomly drops and rescales task-vector entries before composition. This differs from magnitude trimming and can be used in a broader merging pipeline; it is not part of the original TIES algorithm.
 
 **IA3** ([local recap](peft_2022_ia3-t-few.md)) supplies the parameter-efficient ingredients in this paper. TIES is not a new adapter architecture and does not inherently depend on IA3; it is tested on full-model and PEFT checkpoints.
 
@@ -630,7 +630,7 @@ The few-shot mean-initialized result **67.7 minus 66.4 equals 1.3 points**. Appe
 - **Papers-with-Code:** not used as a primary source.
 - **Original figure sources:** [Figure 1](https://arxiv.org/html/2306.01708v2/ties-merging12.svg), [Figure 2](https://arxiv.org/html/2306.01708v2/diagram_conflict1.svg), [Figure 3](https://arxiv.org/html/2306.01708v2/topk.svg), [Figure 6](https://arxiv.org/html/2306.01708v2/t5-large_num_tasks.svg).
 - **Related local recaps:** [Model Soups](merging_2022_model-soups.md), [IA3 / T-Few](peft_2022_ia3-t-few.md), [T5](backbone_2019_t5-prefix-lm.md), [BERT](bert-encoder_2018_bert-pretraining.md).
-- **Related / successor papers:** [Task Arithmetic](https://arxiv.org/abs/2212.04089), [Fisher merging](https://arxiv.org/abs/2111.09832), [RegMean](https://arxiv.org/abs/2212.09849), [DARE](https://arxiv.org/abs/2311.03099).
+- **Related / successor papers:** [Task Arithmetic](https://arxiv.org/abs/2212.04089), [Fisher merging](https://arxiv.org/abs/2111.09832), [RegMean](https://arxiv.org/abs/2212.09849), [DARE](merging_2023_dare-super-mario.md).
 
 **BibTeX:**
 
