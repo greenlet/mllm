@@ -508,7 +508,7 @@ In-depth threads grouping related references by lineage. Each thread doc has an 
 [ModelSoups]: ../papers/merging_2022_model-soups.md "Wortsman et al., Model Soups (2022)"
 [TIES]: ../papers/merging_2023_ties-merging.md "Yadav et al., TIES-Merging (2023)"
 [DARE]: ../papers/merging_2023_dare-super-mario.md "Yu et al., DARE (2023)"
-[CatForget]: https://arxiv.org/abs/1612.00796 "Kirkpatrick et al., Overcoming Catastrophic Forgetting (EWC, 2016)"
+[CatForget]: ../papers/continual_2016_ewc-catastrophic-forgetting.md "Kirkpatrick et al., Overcoming Catastrophic Forgetting (EWC, 2016)"
 [MRL]: https://arxiv.org/abs/2205.13147 "Kusupati et al., Matryoshka Representation Learning (2022)"
 [MTEB]: ../papers/benchmark_2022_mteb.md "Muennighoff et al., MTEB (2022)"
 [IntrinsicDim]: https://www.nature.com/articles/s41598-017-11873-y "Facco et al., Estimating the intrinsic dimension via TwoNN (2017)"
