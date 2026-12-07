@@ -386,7 +386,7 @@ The paper proposes expert-count and active-parameter scaling studies, alternativ
 - **Papers-with-Code:** —
 - **Licenses:** [paper: CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [code: Apache 2.0](https://github.com/nomic-ai/contrastors/blob/main/LICENSE) · [model: Apache 2.0](https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe)
 - **Related local reviews:** [Nomic Embed v1](retrieval_2024_nomic-embed.md) · [BGE-M3](retrieval_2024_bge-m3.md) · [mGTE](retrieval_2024_mgte.md) · [Jina Embeddings v3](retrieval_2024_jina-embeddings-v3.md) · [E5](retrieval_2022_e5.md) · [GTE](retrieval_2023_gte.md)
-- **Related external work:** [Sparse Upcycling](https://arxiv.org/abs/2212.05055) · [Switch Transformers](https://arxiv.org/abs/2101.03961) · [Matryoshka Representation Learning](https://arxiv.org/abs/2205.13147) · [Arctic Embed 2.0](https://arxiv.org/abs/2412.04506)
+- **Related external work:** [Sparse Upcycling](https://arxiv.org/abs/2212.05055) · [Switch Transformers](https://arxiv.org/abs/2101.03961) · [Matryoshka Representation Learning](representation_2022_matryoshka-learning.md) · [Arctic Embed 2.0](https://arxiv.org/abs/2412.04506)
 - **Context overview:** [BERT-family encoders, hybrid and contextual embeddings](../bert/overview.md#87-hybrid-and-contextual-embeddings)
 - **BibTeX:**
 
