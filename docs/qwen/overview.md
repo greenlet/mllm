@@ -511,7 +511,7 @@ In-depth threads grouping related references by lineage. Each thread doc has an 
 [CatForget]: ../papers/continual_2016_ewc-catastrophic-forgetting.md "Kirkpatrick et al., Overcoming Catastrophic Forgetting (EWC, 2016)"
 [MRL]: ../papers/representation_2022_matryoshka-learning.md "Kusupati et al., Matryoshka Representation Learning (2022)"
 [MTEB]: ../papers/benchmark_2022_mteb.md "Muennighoff et al., MTEB (2022)"
-[IntrinsicDim]: https://www.nature.com/articles/s41598-017-11873-y "Facco et al., Estimating the intrinsic dimension via TwoNN (2017)"
+[IntrinsicDim]: ../papers/intrinsic-dimension_2017_twonn-estimator.md "Facco et al., Estimating the intrinsic dimension via TwoNN (2017)"
 [IntrinsicDimSGD]: https://arxiv.org/abs/2012.13255 "Aghajanyan et al., Intrinsic Dimensionality Explains the Effectiveness of LM Fine-Tuning (2020)"
 [GeometryLLM]: https://arxiv.org/abs/2302.00294 "Valeriani et al., The Geometry of Hidden Representations of LLMs (2023)"
 [LLMID]: https://arxiv.org/abs/2405.06915 "Cheng et al., Emergence of a High-Dimensional Abstraction Phase in LLMs (2024)"
