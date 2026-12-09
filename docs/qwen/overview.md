@@ -69,7 +69,7 @@ Qwen uses a **byte‑level BPE** tokenizer ([Sennrich et al.][BPE], [Wang et al.
 | `Qwen3‑Embedding‑4B`      | Qwen3‑4B   | 2,560 (MRL) | last‑token | 32K |
 | `Qwen3‑Embedding‑8B`      | Qwen3‑8B   | 4,096 (MRL, truncatable to 1024/2048) | last‑token | 32K |
 
-**Intrinsic dimensionality.** Although the residual stream is 4K–8K wide, empirical analyses with [intrinsic‑dimension probes][IntrinsicDim] (TwoNN, MLE, PR‑rank) on Qwen2/3 hidden states report effective dimensions of roughly **80–250** in middle layers and **<100** near the output — a pattern consistent with other large LMs ([Valeriani et al.][GeometryLLM], [Cheng et al. *LLM‑ID*][LLMID]) and with the [Linear Representation Hypothesis][LRH] / superposition view of [Elhage et al.][Superposition]. For task‑adaptation, [Aghajanyan et al.][IntrinsicDimSGD] showed that fine‑tuning a 7B‑class model on a downstream task only needs an *intrinsic* update of dimension ~$10^2$–$10^3$, which is exactly the regime exploited by [LoRA][LoRA] and friends (see §6).
+**Intrinsic dimensionality.** Although the residual stream is 4K–8K wide, empirical analyses with [intrinsic‑dimension probes][IntrinsicDim] (TwoNN, MLE, PR‑rank) on Qwen2/3 hidden states report effective dimensions of roughly **80–250** in middle layers and **<100** near the output — a pattern consistent with other large LMs ([Valeriani et al.][GeometryLLM], [Cheng et al. *LLM‑ID*][LLMID]) and with the [Linear Representation Hypothesis][LRH] / superposition view of [Elhage et al.][Superposition]. For task‑adaptation, [Aghajanyan et al.][IntrinsicDimSGD] reached 90% of RoBERTa‑Large's full‑finetuning accuracy with **207** structure‑aware intrinsic parameters on MRPC and **774** on QQP. These are random‑subspace adaptation dimensions, not hidden‑state dimensions or LoRA ranks; they motivate compact updates but do not determine the rank used by [LoRA][LoRA] (see §6).
 
 ### 2.3 Mixture‑of‑Experts ([MoE][MoE])
 - **Fine‑grained experts with shared experts** ([DeepSeek‑MoE][DeepSeekMoE]) in Qwen2 / 2.5 / 3 MoE.
@@ -512,7 +512,7 @@ In-depth threads grouping related references by lineage. Each thread doc has an 
 [MRL]: ../papers/representation_2022_matryoshka-learning.md "Kusupati et al., Matryoshka Representation Learning (2022)"
 [MTEB]: ../papers/benchmark_2022_mteb.md "Muennighoff et al., MTEB (2022)"
 [IntrinsicDim]: ../papers/intrinsic-dimension_2017_twonn-estimator.md "Facco et al., Estimating the intrinsic dimension via TwoNN (2017)"
-[IntrinsicDimSGD]: https://arxiv.org/abs/2012.13255 "Aghajanyan et al., Intrinsic Dimensionality Explains the Effectiveness of LM Fine-Tuning (2020)"
+[IntrinsicDimSGD]: ../papers/intrinsic-dimension_2020_lm-finetuning.md "Aghajanyan et al., Intrinsic Dimensionality Explains the Effectiveness of LM Fine-Tuning (2020)"
 [GeometryLLM]: https://arxiv.org/abs/2302.00294 "Valeriani et al., The Geometry of Hidden Representations of LLMs (2023)"
 [LLMID]: https://arxiv.org/abs/2405.06915 "Cheng et al., Emergence of a High-Dimensional Abstraction Phase in LLMs (2024)"
 [LRH]: https://arxiv.org/abs/2311.03658 "Park et al., The Linear Representation Hypothesis (2023)"

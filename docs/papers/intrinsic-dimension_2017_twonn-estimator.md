@@ -559,7 +559,7 @@ A scalar estimate does not supply a globally valid low-dimensional chart, prove 
 
 [Levina and Bickel's maximum-likelihood estimator](https://papers.nips.cc/paper_files/paper/2004/hash/74934548253bcab8490ebd74afed7031-Abstract.html) uses larger nearest-neighbor neighborhoods to estimate dimension. [DANCo](https://doi.org/10.1016/j.patcog.2014.02.013) combines distance and angle concentration and is the comparator discussed in this paper; the main-text evidence favors different methods under different geometries.
 
-The next distinct question in the broader intrinsic-dimension literature is task adaptation in parameter space, as in [Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning](https://arxiv.org/abs/2012.13255). That quantity should not be equated with the dimension of a hidden-state or pixel point cloud.
+The next distinct question in the broader intrinsic-dimension literature is task adaptation in parameter space, as in [Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning](intrinsic-dimension_2020_lm-finetuning.md). That quantity should not be equated with the dimension of a hidden-state or pixel point cloud.
 
 ## Links
 
@@ -575,7 +575,7 @@ The next distinct question in the broader intrinsic-dimension literature is task
 - **Papers-with-Code:** not used as a primary source.
 - **Figure provenance:** [Figure 1](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5e24/5610237/b0986c9f43a8/41598_2017_11873_Fig1_HTML.jpg), [Figure 3](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5e24/5610237/d7c8a043c4c0/41598_2017_11873_Fig3_HTML.jpg), [Figure 4](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5e24/5610237/facb2e8bc45d/41598_2017_11873_Fig4_HTML.jpg), [Figure 5](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5e24/5610237/a1fc47aa4b4d/41598_2017_11873_Fig5_HTML.jpg).
 - **Figure attribution:** reproduced from Facco et al. (2017), copyright the authors, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Original figure content is unchanged; explanatory Markdown captions are new.
-- **Related:** [Matryoshka Representation Learning](representation_2022_matryoshka-learning.md), [Levina-Bickel MLE](https://papers.nips.cc/paper_files/paper/2004/hash/74934548253bcab8490ebd74afed7031-Abstract.html), [DANCo](https://doi.org/10.1016/j.patcog.2014.02.013), [intrinsic dimension of language-model finetuning](https://arxiv.org/abs/2012.13255).
+- **Related:** [Matryoshka Representation Learning](representation_2022_matryoshka-learning.md), [Levina-Bickel MLE](https://papers.nips.cc/paper_files/paper/2004/hash/74934548253bcab8490ebd74afed7031-Abstract.html), [DANCo](https://doi.org/10.1016/j.patcog.2014.02.013), [intrinsic dimension of language-model finetuning](intrinsic-dimension_2020_lm-finetuning.md).
 
 **BibTeX:**
 
