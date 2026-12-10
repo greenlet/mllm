@@ -69,7 +69,7 @@ Qwen uses a **byte‑level BPE** tokenizer ([Sennrich et al.][BPE], [Wang et al.
 | `Qwen3‑Embedding‑4B`      | Qwen3‑4B   | 2,560 (MRL) | last‑token | 32K |
 | `Qwen3‑Embedding‑8B`      | Qwen3‑8B   | 4,096 (MRL, truncatable to 1024/2048) | last‑token | 32K |
 
-**Intrinsic dimensionality.** Although the residual stream is 4K–8K wide, empirical analyses with [intrinsic‑dimension probes][IntrinsicDim] (TwoNN, MLE, PR‑rank) on Qwen2/3 hidden states report effective dimensions of roughly **80–250** in middle layers and **<100** near the output — a pattern consistent with other large LMs ([Valeriani et al.][GeometryLLM], [Cheng et al. *LLM‑ID*][LLMID]) and with the [Linear Representation Hypothesis][LRH] / superposition view of [Elhage et al.][Superposition]. For task‑adaptation, [Aghajanyan et al.][IntrinsicDimSGD] reached 90% of RoBERTa‑Large's full‑finetuning accuracy with **207** structure‑aware intrinsic parameters on MRPC and **774** on QQP. These are random‑subspace adaptation dimensions, not hidden‑state dimensions or LoRA ranks; they motivate compact updates but do not determine the rank used by [LoRA][LoRA] (see §6).
+**Intrinsic dimensionality.** Residual-stream width is an ambient dimension, not the intrinsic dimension of a hidden-state sample cloud. Using [TwoNN][IntrinsicDim], [Valeriani et al.][GeometryLLM] find low-dimensional intermediate regions in pooled protein and image transformer representations, with richer semantic neighborhoods than near the output; their preliminary Llama-2-70B sentiment analysis has a more complex multi-peak profile. These are dataset-, layer-, pooling-, and estimator-dependent findings, not measurements of Qwen2/3 hidden-state dimensions. See also [Cheng et al. *LLM‑ID*][LLMID], the [Linear Representation Hypothesis][LRH], and the superposition view of [Elhage et al.][Superposition]. For task‑adaptation, [Aghajanyan et al.][IntrinsicDimSGD] reached 90% of RoBERTa‑Large's full‑finetuning accuracy with **207** structure‑aware intrinsic parameters on MRPC and **774** on QQP. These are random‑subspace adaptation dimensions, not hidden‑state dimensions or LoRA ranks; they motivate compact updates but do not determine the rank used by [LoRA][LoRA] (see §6).
 
 ### 2.3 Mixture‑of‑Experts ([MoE][MoE])
 - **Fine‑grained experts with shared experts** ([DeepSeek‑MoE][DeepSeekMoE]) in Qwen2 / 2.5 / 3 MoE.
@@ -383,7 +383,7 @@ In-depth threads grouping related references by lineage. Each thread doc has an 
 - [Muennighoff et al., *MTEB* (2022)][MTEB]
 - [Facco et al., *Estimating the intrinsic dimension via TwoNN* (2017)][IntrinsicDim]
 - [Aghajanyan et al., *Intrinsic Dimensionality Explains the Effectiveness of LM Fine-Tuning* (2020)][IntrinsicDimSGD]
-- [Valeriani et al., *The Geometry of Hidden Representations of LLMs* (2023)][GeometryLLM]
+- [Valeriani et al., *The geometry of hidden representations of large transformer models* (2023)][GeometryLLM]
 - [Cheng et al., *Emergence of a High-Dimensional Abstraction Phase in LLMs* (2024)][LLMID]
 - [Park et al., *The Linear Representation Hypothesis* (2023)][LRH]
 - [Elhage et al., *Toy Models of Superposition* (Anthropic, 2022)][Superposition]
@@ -513,7 +513,7 @@ In-depth threads grouping related references by lineage. Each thread doc has an 
 [MTEB]: ../papers/benchmark_2022_mteb.md "Muennighoff et al., MTEB (2022)"
 [IntrinsicDim]: ../papers/intrinsic-dimension_2017_twonn-estimator.md "Facco et al., Estimating the intrinsic dimension via TwoNN (2017)"
 [IntrinsicDimSGD]: ../papers/intrinsic-dimension_2020_lm-finetuning.md "Aghajanyan et al., Intrinsic Dimensionality Explains the Effectiveness of LM Fine-Tuning (2020)"
-[GeometryLLM]: https://arxiv.org/abs/2302.00294 "Valeriani et al., The Geometry of Hidden Representations of LLMs (2023)"
+[GeometryLLM]: ../papers/intrinsic-dimension_2023_transformer-representation-geometry.md "Valeriani et al., The geometry of hidden representations of large transformer models (2023)"
 [LLMID]: https://arxiv.org/abs/2405.06915 "Cheng et al., Emergence of a High-Dimensional Abstraction Phase in LLMs (2024)"
 [LRH]: https://arxiv.org/abs/2311.03658 "Park et al., The Linear Representation Hypothesis (2023)"
 [Superposition]: https://transformer-circuits.pub/2022/toy_model/index.html "Elhage et al., Toy Models of Superposition (Anthropic, 2022)"
