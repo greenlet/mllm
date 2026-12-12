@@ -385,7 +385,7 @@ In-depth threads grouping related references by lineage. Each thread doc has an 
 - [Aghajanyan et al., *Intrinsic Dimensionality Explains the Effectiveness of LM Fine-Tuning* (2020)][IntrinsicDimSGD]
 - [Valeriani et al., *The geometry of hidden representations of large transformer models* (2023)][GeometryLLM]
 - [Cheng et al., *Emergence of a High-Dimensional Abstraction Phase in Language Transformers* (2024; ICLR 2025)][LLMID]
-- [Park et al., *The Linear Representation Hypothesis* (2023)][LRH]
+- [Park et al., *The Linear Representation Hypothesis and the Geometry of Large Language Models* (2023; ICML 2024)][LRH]
 - [Elhage et al., *Toy Models of Superposition* (Anthropic, 2022)][Superposition]
 
 ### Benchmarks
@@ -515,7 +515,7 @@ In-depth threads grouping related references by lineage. Each thread doc has an 
 [IntrinsicDimSGD]: ../papers/intrinsic-dimension_2020_lm-finetuning.md "Aghajanyan et al., Intrinsic Dimensionality Explains the Effectiveness of LM Fine-Tuning (2020)"
 [GeometryLLM]: ../papers/intrinsic-dimension_2023_transformer-representation-geometry.md "Valeriani et al., The geometry of hidden representations of large transformer models (2023)"
 [LLMID]: ../papers/intrinsic-dimension_2024_lm-abstraction-phase.md "Cheng et al., Emergence of a High-Dimensional Abstraction Phase in Language Transformers (2024; ICLR 2025)"
-[LRH]: https://arxiv.org/abs/2311.03658 "Park et al., The Linear Representation Hypothesis (2023)"
+[LRH]: ../papers/representation_2023_linear-hypothesis-geometry.md "Park et al., The Linear Representation Hypothesis (2023)"
 [Superposition]: https://transformer-circuits.pub/2022/toy_model/index.html "Elhage et al., Toy Models of Superposition (Anthropic, 2022)"
 [MMLU]: https://arxiv.org/abs/2009.03300 "Hendrycks et al., MMLU (2020)"
 [MMLUPro]: https://arxiv.org/abs/2406.01574 "Wang et al., MMLU-Pro (2024)"
