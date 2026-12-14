@@ -517,7 +517,7 @@ In-depth threads grouping related references by lineage. Each thread doc has an 
 [LLMID]: ../papers/intrinsic-dimension_2024_lm-abstraction-phase.md "Cheng et al., Emergence of a High-Dimensional Abstraction Phase in Language Transformers (2024; ICLR 2025)"
 [LRH]: ../papers/representation_2023_linear-hypothesis-geometry.md "Park et al., The Linear Representation Hypothesis (2023)"
 [Superposition]: ../papers/representation_2022_toy-models-superposition.md "Elhage et al., Toy Models of Superposition (Anthropic, 2022)"
-[MMLU]: https://arxiv.org/abs/2009.03300 "Hendrycks et al., MMLU (2020)"
+[MMLU]: ../papers/benchmark_2020_mmlu-multitask-understanding.md "Hendrycks et al., MMLU (2020)"
 [MMLUPro]: https://arxiv.org/abs/2406.01574 "Wang et al., MMLU-Pro (2024)"
 [GPQA]: https://arxiv.org/abs/2311.12022 "Rein et al., GPQA (2023)"
 [MATH]: https://arxiv.org/abs/2103.03874 "Hendrycks et al., MATH (2021)"
