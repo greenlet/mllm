@@ -518,7 +518,7 @@ In-depth threads grouping related references by lineage. Each thread doc has an 
 [LRH]: ../papers/representation_2023_linear-hypothesis-geometry.md "Park et al., The Linear Representation Hypothesis (2023)"
 [Superposition]: ../papers/representation_2022_toy-models-superposition.md "Elhage et al., Toy Models of Superposition (Anthropic, 2022)"
 [MMLU]: ../papers/benchmark_2020_mmlu-multitask-understanding.md "Hendrycks et al., MMLU (2020)"
-[MMLUPro]: https://arxiv.org/abs/2406.01574 "Wang et al., MMLU-Pro (2024)"
+[MMLUPro]: ../papers/benchmark_2024_mmlu-pro.md "Wang et al., MMLU-Pro (2024)"
 [GPQA]: https://arxiv.org/abs/2311.12022 "Rein et al., GPQA (2023)"
 [MATH]: https://arxiv.org/abs/2103.03874 "Hendrycks et al., MATH (2021)"
 [HumanEval]: https://arxiv.org/abs/2107.03374 "Chen et al., HumanEval / Codex (2021)"

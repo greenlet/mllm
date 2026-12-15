@@ -678,7 +678,7 @@ Later work, **[Are We Done with MMLU?](https://arxiv.org/abs/2406.04127)**, audi
 
 ### Broader successors change the test rather than merely renaming it
 
-**[MMLU-Pro](https://arxiv.org/abs/2406.01574)** develops a more challenging, reasoning-oriented successor with more answer choices and dataset refinement. Its scores should not be substituted into the original four-option benchmark or interpreted using the same random baseline.
+**[MMLU-Pro](benchmark_2024_mmlu-pro.md)** develops a more challenging, reasoning-oriented successor with more answer choices and dataset refinement. Its scores should not be substituted into the original four-option benchmark or interpreted using the same random baseline.
 
 An evaluation involving chain-of-thought, tools, retrieval, or repeated sampling is likewise a distinct protocol even when it uses MMLU questions.
 
@@ -700,7 +700,7 @@ An evaluation involving chain-of-thought, tools, retrieval, or repeated sampling
 - **Talks / videos:** no separate author recording verified.
 - **OpenReview / venue page:** [ICLR 2021 record](https://openreview.net/forum?id=d7KBjmI3GmQ). The page presented a browser-verification gate during this review; venue metadata was also confirmed by the paper and arXiv record.
 - **Papers-with-Code:** no separate record verified; use the author implementation.
-- **Related / successor papers:** [MMLU-Pro](https://arxiv.org/abs/2406.01574); [Are We Done with MMLU? / MMLU-Redux](https://arxiv.org/abs/2406.04127); [MTEB recap](benchmark_2022_mteb.md); [MMTEB recap](benchmark_2025_mmteb.md).
+- **Related / successor papers:** [MMLU-Pro](benchmark_2024_mmlu-pro.md); [Are We Done with MMLU? / MMLU-Redux](https://arxiv.org/abs/2406.04127); [MTEB recap](benchmark_2022_mteb.md); [MMTEB recap](benchmark_2025_mmteb.md).
 
 **BibTeX:**
 
