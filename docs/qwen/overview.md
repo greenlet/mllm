@@ -519,7 +519,7 @@ In-depth threads grouping related references by lineage. Each thread doc has an 
 [Superposition]: ../papers/representation_2022_toy-models-superposition.md "Elhage et al., Toy Models of Superposition (Anthropic, 2022)"
 [MMLU]: ../papers/benchmark_2020_mmlu-multitask-understanding.md "Hendrycks et al., MMLU (2020)"
 [MMLUPro]: ../papers/benchmark_2024_mmlu-pro.md "Wang et al., MMLU-Pro (2024)"
-[GPQA]: https://arxiv.org/abs/2311.12022 "Rein et al., GPQA (2023)"
+[GPQA]: ../papers/benchmark_2023_gpqa.md "Rein et al., GPQA (2023)"
 [MATH]: https://arxiv.org/abs/2103.03874 "Hendrycks et al., MATH (2021)"
 [HumanEval]: https://arxiv.org/abs/2107.03374 "Chen et al., HumanEval / Codex (2021)"
 [MBPP]: https://arxiv.org/abs/2108.07732 "Austin et al., MBPP (2021)"
