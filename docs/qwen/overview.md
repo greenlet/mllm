@@ -520,7 +520,7 @@ In-depth threads grouping related references by lineage. Each thread doc has an 
 [MMLU]: ../papers/benchmark_2020_mmlu-multitask-understanding.md "Hendrycks et al., MMLU (2020)"
 [MMLUPro]: ../papers/benchmark_2024_mmlu-pro.md "Wang et al., MMLU-Pro (2024)"
 [GPQA]: ../papers/benchmark_2023_gpqa.md "Rein et al., GPQA (2023)"
-[MATH]: https://arxiv.org/abs/2103.03874 "Hendrycks et al., MATH (2021)"
+[MATH]: ../papers/benchmark_2021_math-problem-solving.md "Hendrycks et al., MATH (2021)"
 [HumanEval]: https://arxiv.org/abs/2107.03374 "Chen et al., HumanEval / Codex (2021)"
 [MBPP]: https://arxiv.org/abs/2108.07732 "Austin et al., MBPP (2021)"
 [LiveCodeBench]: https://arxiv.org/abs/2403.07974 "Jain et al., LiveCodeBench (2024)"
