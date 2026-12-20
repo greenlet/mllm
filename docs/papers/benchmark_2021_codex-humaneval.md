@@ -654,7 +654,7 @@ Do not compare these protocols as though they all returned one equally reliable 
 - **[Self-consistency](reasoning_2022_self-consistency.md)** aggregates answers across reasoning samples rather than relying on an oracle test suite; it is related in its use of sampling, not identical to pass@k.
 - **[APPS](https://arxiv.org/abs/2105.09938)** evaluates fuller programming-challenge solutions and is directly tested in this paper. Its I/O format, difficulty groups, and public examples change the evaluation problem.
 - **[EvalPlus](https://arxiv.org/abs/2305.01210)** strengthens functional testing of code-generation benchmarks, addressing the gap between passing a limited original suite and broader correctness.
-- **[LiveCodeBench](https://arxiv.org/abs/2403.07974)** and **[BigCodeBench](https://arxiv.org/abs/2406.15877)** broaden later code evaluation along different axes. Their scores and task populations must not be presented as interchangeable with original HumanEval.
+- **[LiveCodeBench](benchmark_2024_livecodebench.md)** and **[BigCodeBench](https://arxiv.org/abs/2406.15877)** broaden later code evaluation along different axes. Their scores and task populations must not be presented as interchangeable with original HumanEval.
 
 ## Links
 
@@ -667,7 +667,7 @@ Do not compare these protocols as though they all returned one equally reliable 
 - **Talks / videos:** no separate recording used as a source.
 - **OpenReview / venue page:** no separate proceedings venue established for this arXiv technical report.
 - **Papers-with-Code:** not used as a source.
-- **Related / successor papers:** [MATH](benchmark_2021_math-problem-solving.md); [GSM8K](benchmark_2021_gsm8k.md); [self-consistency](reasoning_2022_self-consistency.md); [APPS](https://arxiv.org/abs/2105.09938); [EvalPlus](https://arxiv.org/abs/2305.01210); [LiveCodeBench](https://arxiv.org/abs/2403.07974); [BigCodeBench](https://arxiv.org/abs/2406.15877).
+- **Related / successor papers:** [MATH](benchmark_2021_math-problem-solving.md); [GSM8K](benchmark_2021_gsm8k.md); [self-consistency](reasoning_2022_self-consistency.md); [APPS](https://arxiv.org/abs/2105.09938); [EvalPlus](https://arxiv.org/abs/2305.01210); [LiveCodeBench](benchmark_2024_livecodebench.md); [BigCodeBench](https://arxiv.org/abs/2406.15877).
 
 **BibTeX:** abbreviated author field; the official repository supplies the full author list.
 
