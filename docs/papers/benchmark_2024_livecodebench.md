@@ -678,7 +678,7 @@ In particular, the appendix's difficulty-weighted totals raise a concrete popula
 - **[CRUXEval](https://arxiv.org/abs/2401.03065)** supplies a direct antecedent for execution-based code reasoning. Comparing it with LiveCodeBench requires accounting for different construction and filtering criteria.
 - **[CodeT](https://arxiv.org/abs/2207.10397)** connects generated tests to program selection. LiveCodeBench's fixed-input output prediction isolates only part of that broader workflow.
 - **[AlphaCodium](https://arxiv.org/abs/2401.08500)** combines reasoning, test generation, code generation, and repair in a workflow. LiveCodeBench instead measures several of those capabilities separately.
-- **[BigCodeBench](https://arxiv.org/abs/2406.15877)** is a complementary direction toward broader programming-task demands; its scores should not be presented as interchangeable with contest pass@1.
+- **[BigCodeBench](benchmark_2024_bigcodebench.md)** is a complementary direction toward broader programming-task demands; its scores should not be presented as interchangeable with contest pass@1.
 - **[Chain-of-thought prompting](reasoning_2022_chain-of-thought.md)** and **[self-consistency](reasoning_2022_self-consistency.md)** help contextualize reasoning and sampling. LiveCodeBench's CoT prompt comparison and functional pass metrics are not identical to self-consistency voting.
 
 ## Links
@@ -692,7 +692,7 @@ In particular, the appendix's difficulty-weighted totals raise a concrete popula
 - **Talks / videos:** no additional source used.
 - **OpenReview / venue page:** [ICLR 2025 proceedings abstract](https://proceedings.iclr.cc/paper_files/paper/2025/hash/94074dd5a072d28ff75a76dabed43767-Abstract-Conference.html) | [proceedings PDF](https://proceedings.iclr.cc/paper_files/paper/2025/file/94074dd5a072d28ff75a76dabed43767-Paper-Conference.pdf). The proceedings cover a later expanded collection.
 - **Papers-with-Code:** not used as a source.
-- **Related / successor papers:** [HumanEval](benchmark_2021_codex-humaneval.md); [MBPP](benchmark_2021_mbpp-program-synthesis.md); [EvalPlus](https://arxiv.org/abs/2305.01210); [CRUXEval](https://arxiv.org/abs/2401.03065); [CodeT](https://arxiv.org/abs/2207.10397); [AlphaCodium](https://arxiv.org/abs/2401.08500); [BigCodeBench](https://arxiv.org/abs/2406.15877); [chain-of-thought](reasoning_2022_chain-of-thought.md); [self-consistency](reasoning_2022_self-consistency.md).
+- **Related / successor papers:** [HumanEval](benchmark_2021_codex-humaneval.md); [MBPP](benchmark_2021_mbpp-program-synthesis.md); [EvalPlus](https://arxiv.org/abs/2305.01210); [CRUXEval](https://arxiv.org/abs/2401.03065); [CodeT](https://arxiv.org/abs/2207.10397); [AlphaCodium](https://arxiv.org/abs/2401.08500); [BigCodeBench](benchmark_2024_bigcodebench.md); [chain-of-thought](reasoning_2022_chain-of-thought.md); [self-consistency](reasoning_2022_self-consistency.md).
 - **BibTeX, arXiv version:**
 
 ```bibtex

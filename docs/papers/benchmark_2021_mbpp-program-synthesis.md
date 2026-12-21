@@ -586,7 +586,7 @@ Figure 16 gives another warning: a model can generate a correct arithmetic progr
 - **[MATH](benchmark_2021_math-problem-solving.md)** and **[GSM8K](benchmark_2021_gsm8k.md)** examine mathematical reasoning with different targets and verification assumptions. MathQA-Python instead uses executable arithmetic programs over a filtered dataset.
 - **[Chain-of-thought prompting](reasoning_2022_chain-of-thought.md)** and **[self-consistency](reasoning_2022_self-consistency.md)** later investigate intermediate reasoning and repeated sampling. MBPP's external test-based selection is not the same procedure as voting over sampled final answers.
 - **[EvalPlus](https://arxiv.org/abs/2305.01210)** develops more extensive test-based evaluation for generated programs; its stronger-test motivation connects directly to the weak-test failures demonstrated here. Exact benchmark/version details remain necessary when using expanded test suites.
-- **[LiveCodeBench](benchmark_2024_livecodebench.md)** and **[BigCodeBench](https://arxiv.org/abs/2406.15877)** later broaden code evaluation through different task and evaluation designs. They are follow-up directions, not alternate names for the original MBPP protocol.
+- **[LiveCodeBench](benchmark_2024_livecodebench.md)** and **[BigCodeBench](benchmark_2024_bigcodebench.md)** later broaden code evaluation through different task and evaluation designs. They are follow-up directions, not alternate names for the original MBPP protocol.
 
 ## Links
 
@@ -599,7 +599,7 @@ Figure 16 gives another warning: a model can generate a correct arithmetic progr
 - **Talks / videos:** no additional source used.
 - **OpenReview / venue page:** no separate venue publication verified; this recap covers the arXiv report.
 - **Papers-with-Code:** not used as a source.
-- **Related / successor papers:** [original MathQA](https://aclanthology.org/N19-1245/); [Codex/HumanEval](benchmark_2021_codex-humaneval.md); [MATH](benchmark_2021_math-problem-solving.md); [GSM8K](benchmark_2021_gsm8k.md); [chain-of-thought](reasoning_2022_chain-of-thought.md); [self-consistency](reasoning_2022_self-consistency.md); [EvalPlus](https://arxiv.org/abs/2305.01210); [LiveCodeBench](benchmark_2024_livecodebench.md); [BigCodeBench](https://arxiv.org/abs/2406.15877).
+- **Related / successor papers:** [original MathQA](https://aclanthology.org/N19-1245/); [Codex/HumanEval](benchmark_2021_codex-humaneval.md); [MATH](benchmark_2021_math-problem-solving.md); [GSM8K](benchmark_2021_gsm8k.md); [chain-of-thought](reasoning_2022_chain-of-thought.md); [self-consistency](reasoning_2022_self-consistency.md); [EvalPlus](https://arxiv.org/abs/2305.01210); [LiveCodeBench](benchmark_2024_livecodebench.md); [BigCodeBench](benchmark_2024_bigcodebench.md).
 - **BibTeX:**
 
 ```bibtex
