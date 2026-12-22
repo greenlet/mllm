@@ -526,7 +526,7 @@ In-depth threads grouping related references by lineage. Each thread doc has an 
 [LiveCodeBench]: ../papers/benchmark_2024_livecodebench.md "Jain et al., LiveCodeBench (2024)"
 [BigCodeBench]: ../papers/benchmark_2024_bigcodebench.md "Zhuo et al., BigCodeBench (2024)"
 [Spider]: https://arxiv.org/abs/1809.08887 "Yu et al., Spider text-to-SQL (2018)"
-[IFEval]: https://arxiv.org/abs/2311.07911 "Zhou et al., IFEval (2023)"
+[IFEval]: ../papers/benchmark_2023_ifeval.md "Zhou et al., IFEval (2023)"
 [ArenaHard]: https://lmsys.org/blog/2024-04-19-arena-hard/ "LMSYS, Arena-Hard (2024)"
 [BFCL]: https://gorilla.cs.berkeley.edu/leaderboard.html "Berkeley Function Calling Leaderboard"
 [AIME]: https://artofproblemsolving.com/wiki/index.php/AIME_Problems_and_Solutions "AIME competition problems"
