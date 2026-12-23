@@ -530,7 +530,7 @@ In-depth threads grouping related references by lineage. Each thread doc has an 
 [ArenaHard]: https://lmsys.org/blog/2024-04-19-arena-hard/ "LMSYS, Arena-Hard (2024)"
 [BFCL]: https://gorilla.cs.berkeley.edu/leaderboard.html "Berkeley Function Calling Leaderboard"
 [AIME]: https://artofproblemsolving.com/wiki/index.php/AIME_Problems_and_Solutions "AIME competition problems"
-[MMMU]: https://arxiv.org/abs/2311.16502 "Yue et al., MMMU (2023)"
+[MMMU]: ../papers/benchmark_2023_mmmu.md "Yue et al., MMMU (2023)"
 [DocVQA]: https://arxiv.org/abs/2007.00398 "Mathew et al., DocVQA (2020)"
 [ChartQA]: https://arxiv.org/abs/2203.10244 "Masry et al., ChartQA (2022)"
 [MathVista]: https://arxiv.org/abs/2310.02255 "Lu et al., MathVista (2023)"
