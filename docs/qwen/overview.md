@@ -531,7 +531,7 @@ In-depth threads grouping related references by lineage. Each thread doc has an 
 [BFCL]: https://gorilla.cs.berkeley.edu/leaderboard.html "Berkeley Function Calling Leaderboard"
 [AIME]: https://artofproblemsolving.com/wiki/index.php/AIME_Problems_and_Solutions "AIME competition problems"
 [MMMU]: ../papers/benchmark_2023_mmmu.md "Yue et al., MMMU (2023)"
-[DocVQA]: https://arxiv.org/abs/2007.00398 "Mathew et al., DocVQA (2020)"
+[DocVQA]: ../papers/benchmark_2020_docvqa.md "Mathew et al., DocVQA (2020)"
 [ChartQA]: https://arxiv.org/abs/2203.10244 "Masry et al., ChartQA (2022)"
 [MathVista]: https://arxiv.org/abs/2310.02255 "Lu et al., MathVista (2023)"
 [OCRBench]: https://arxiv.org/abs/2305.07895 "Liu et al., OCRBench (2023)"

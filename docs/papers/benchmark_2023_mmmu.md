@@ -707,7 +707,7 @@ Those changes target shortcuts and input-format robustness. They also change the
 
 - **[MMLU](benchmark_2020_mmlu-multitask-understanding.md), [MMLU-Pro](benchmark_2024_mmlu-pro.md), and [GPQA](benchmark_2023_gpqa.md)** cover subject knowledge and reasoning in primarily text-based settings. MMMU adds visual representations rather than making those protocols interchangeable.
 - **[MathVista](https://arxiv.org/abs/2310.02255)** focuses on mathematical reasoning in visual contexts. It has a narrower subject emphasis than MMMU but is complementary for diagnosing mathematical multimodal abilities.
-- **[DocVQA](https://arxiv.org/abs/2007.00398)** and **[ChartQA](https://arxiv.org/abs/2203.10244)** emphasize document and chart understanding. They help isolate capabilities that appear among MMMU's heterogeneous inputs.
+- **[DocVQA](benchmark_2020_docvqa.md)** and **[ChartQA](https://arxiv.org/abs/2203.10244)** emphasize document and chart understanding. They help isolate capabilities that appear among MMMU's heterogeneous inputs.
 - **[IFEval](benchmark_2023_ifeval.md)** checks explicit instruction compliance rather than substantive multimodal answer correctness. A model can be strong on one dimension and weak on the other.
 - **[Chain-of-thought](reasoning_2022_chain-of-thought.md)** and **[self-consistency](reasoning_2022_self-consistency.md)** concern prompting and inference-time reasoning strategies. MMMU's historical zero-shot results are not automatically results for every such intervention.
 
@@ -723,7 +723,7 @@ Those changes target shortcuts and input-format robustness. They also change the
 - **Talks / videos:** no additional source used.
 - **OpenReview / venue page:** [CVPR 2024 official paper page](https://openaccess.thecvf.com/content/CVPR2024/html/Yue_MMMU_A_Massive_Multi-discipline_Multimodal_Understanding_and_Reasoning_Benchmark_for_CVPR_2024_paper.html).
 - **Papers-with-Code:** not used as a factual source.
-- **Related / successor papers:** [MMLU](benchmark_2020_mmlu-multitask-understanding.md); [MMLU-Pro](benchmark_2024_mmlu-pro.md); [GPQA](benchmark_2023_gpqa.md); [IFEval](benchmark_2023_ifeval.md); [MathVista](https://arxiv.org/abs/2310.02255); [DocVQA](https://arxiv.org/abs/2007.00398); [ChartQA](https://arxiv.org/abs/2203.10244); [MMMU-Pro](https://arxiv.org/abs/2409.02813).
+- **Related / successor papers:** [MMLU](benchmark_2020_mmlu-multitask-understanding.md); [MMLU-Pro](benchmark_2024_mmlu-pro.md); [GPQA](benchmark_2023_gpqa.md); [IFEval](benchmark_2023_ifeval.md); [MathVista](https://arxiv.org/abs/2310.02255); [DocVQA](benchmark_2020_docvqa.md); [ChartQA](https://arxiv.org/abs/2203.10244); [MMMU-Pro](https://arxiv.org/abs/2409.02813).
 - **BibTeX:**
 
 ```bibtex
