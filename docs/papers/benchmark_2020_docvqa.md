@@ -619,7 +619,7 @@ Pin the dataset, code, OCR outputs, checkpoint, exclusions, scorer, and normaliz
 - **[InfographicVQA](https://arxiv.org/abs/2104.12756)** puts more emphasis on jointly interpreting text, graphics, and layout. Its task is not restricted to the same short extractive single-page protocol.
 - **[Multipage DocVQA](https://rrc.cvc.uab.es/?ch=17&com=tasks)** adds page selection and multipage context. A strong single-page answerer does not automatically solve retrieval over a document.
 - **[MMMU](benchmark_2023_mmmu.md)** evaluates a broader set of subject-specific visual questions, including non-document images and multiple-choice tasks. It is complementary to document reading, not a drop-in replacement for ANLS-based DocVQA.
-- **[ChartQA](https://arxiv.org/abs/2203.10244)** focuses on chart interpretation and reasoning. It isolates one visual-document capability that a generic page benchmark only samples.
+- **[ChartQA](benchmark_2022_chartqa.md)** focuses on chart interpretation and reasoning. It isolates one visual-document capability that a generic page benchmark only samples.
 
 ## Links
 
@@ -635,7 +635,7 @@ Pin the dataset, code, OCR outputs, checkpoint, exclusions, scorer, and normaliz
 - **Talks / videos:** no additional source used.
 - **OpenReview / venue page:** [WACV 2021 official paper page](https://openaccess.thecvf.com/content/WACV2021/html/Mathew_DocVQA_A_Dataset_for_VQA_on_Document_Images_WACV_2021_paper.html).
 - **Papers-with-Code:** not used as a factual source.
-- **Related / successor papers:** [MMMU](benchmark_2023_mmmu.md); [LayoutLM](https://arxiv.org/abs/1912.13318); [LayoutLMv2](https://arxiv.org/abs/2012.14740); [Donut](https://arxiv.org/abs/2111.15664); [InfographicVQA](https://arxiv.org/abs/2104.12756); [ChartQA](https://arxiv.org/abs/2203.10244).
+- **Related / successor papers:** [MMMU](benchmark_2023_mmmu.md); [LayoutLM](https://arxiv.org/abs/1912.13318); [LayoutLMv2](https://arxiv.org/abs/2012.14740); [Donut](https://arxiv.org/abs/2111.15664); [InfographicVQA](https://arxiv.org/abs/2104.12756); [ChartQA](benchmark_2022_chartqa.md).
 - **BibTeX:**
 
 ```bibtex
