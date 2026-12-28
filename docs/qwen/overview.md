@@ -535,7 +535,7 @@ In-depth threads grouping related references by lineage. Each thread doc has an 
 [ChartQA]: ../papers/benchmark_2022_chartqa.md "Masry et al., ChartQA (2022)"
 [MathVista]: ../papers/benchmark_2023_mathvista.md "Lu et al., MathVista (2023)"
 [OCRBench]: ../papers/benchmark_2023_ocrbench.md "Liu et al., OCRBench (2023)"
-[VideoMME]: https://arxiv.org/abs/2405.21075 "Fu et al., Video-MME (2024)"
+[VideoMME]: ../papers/benchmark_2024_video-mme.md "Fu et al., Video-MME (2024)"
 [HFTransformers]: ../papers/systems_2019_hf-transformers.md "Hugging Face Transformers"
 [vLLM]: ../papers/systems_2023_pagedattention-vllm.md "vLLM"
 [SGLang]: ../papers/systems_2023_sglang.md "SGLang"
