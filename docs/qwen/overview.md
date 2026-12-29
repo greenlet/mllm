@@ -525,7 +525,7 @@ In-depth threads grouping related references by lineage. Each thread doc has an 
 [MBPP]: ../papers/benchmark_2021_mbpp-program-synthesis.md "Austin et al., MBPP (2021)"
 [LiveCodeBench]: ../papers/benchmark_2024_livecodebench.md "Jain et al., LiveCodeBench (2024)"
 [BigCodeBench]: ../papers/benchmark_2024_bigcodebench.md "Zhuo et al., BigCodeBench (2024)"
-[Spider]: https://arxiv.org/abs/1809.08887 "Yu et al., Spider text-to-SQL (2018)"
+[Spider]: ../papers/dataset_2018_spider.md "Yu et al., Spider text-to-SQL (2018)"
 [IFEval]: ../papers/benchmark_2023_ifeval.md "Zhou et al., IFEval (2023)"
 [ArenaHard]: https://lmsys.org/blog/2024-04-19-arena-hard/ "LMSYS, Arena-Hard (2024)"
 [BFCL]: https://gorilla.cs.berkeley.edu/leaderboard.html "Berkeley Function Calling Leaderboard"
