@@ -528,7 +528,7 @@ In-depth threads grouping related references by lineage. Each thread doc has an 
 [Spider]: ../papers/dataset_2018_spider.md "Yu et al., Spider text-to-SQL (2018)"
 [IFEval]: ../papers/benchmark_2023_ifeval.md "Zhou et al., IFEval (2023)"
 [ArenaHard]: ../papers/benchmark_2024_arena-hard.md "LMSYS, Arena-Hard (2024)"
-[BFCL]: https://gorilla.cs.berkeley.edu/leaderboard.html "Berkeley Function Calling Leaderboard"
+[BFCL]: ../papers/benchmark_2025_bfcl.md "Berkeley Function Calling Leaderboard"
 [AIME]: https://artofproblemsolving.com/wiki/index.php/AIME_Problems_and_Solutions "AIME competition problems"
 [MMMU]: ../papers/benchmark_2023_mmmu.md "Yue et al., MMMU (2023)"
 [DocVQA]: ../papers/benchmark_2020_docvqa.md "Mathew et al., DocVQA (2020)"
